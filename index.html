@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GKGS Mastery Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        
+        <!-- View 1: Main Menu (Subjects) -->
+        <div id="main-menu-view" class="view active">
+            <header class="dark-header">
+                <h1>GKGS Mastery</h1>
+            </header>
+            <main>
+                <p class="subtitle">Select a Subject to begin</p>
+                <div id="subjects-grid" class="grid-container">
+                    <!-- Subject buttons injected by JS -->
+                </div>
+            </main>
+        </div>
+
+        <!-- View 2: Sub Menu (Topics) -->
+        <div id="sub-menu-view" class="view">
+            <header class="dark-header">
+                <button class="return-btn" id="return-to-main">← Menu</button>
+                <h2 id="subject-title">Subject View</h2>
+            </header>
+            <main>
+                <p class="subtitle">Select a topic to start practicing</p>
+                <div id="topics-grid" class="grid-container">
+                    <!-- Topic buttons injected by JS -->
+                </div>
+            </main>
+        </div>
+
+        <!-- View 3: Quiz Interface -->
+        <div id="quiz-view" class="view">
+            <header class="quiz-header dark-header">
+                <button class="return-btn" id="return-to-sub">← Topics</button>
+                <div class="progress-wrapper">
+                    <span id="progress-text">0 / 30</span>
+                    <div class="progress-bar-background">
+                        <div id="progress-bar-fill"></div>
+                    </div>
+                </div>
+            </header>
+            
+            <main id="quiz-area">
+                <div class="question-card">
+                    <h3 id="question-text">Loading question...</h3>
+                    <div id="options-container">
+                        <!-- Options injected by JS -->
+                    </div>
+
+                    <!-- Facts Container (Hidden until answered) -->
+                    <div id="facts-container">
+                        <h4>💡 Did you know?</h4>
+                        <ul id="facts-list">
+                            <!-- Facts injected by JS -->
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="quiz-controls">
+                    <button id="prev-btn" class="nav-btn">Previous</button>
+                    <button id="next-btn" class="nav-btn">Next</button>
+                </div>
+            </main>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
